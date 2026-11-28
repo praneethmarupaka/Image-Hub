@@ -95,7 +95,7 @@ Open `index.html` using VS Code Live Server.
 
 ## 👨‍💻 Author
 
-**Praneeth**
+**Praneeth Marupaka**
 
 GitHub: https://github.com/praneethmarupaka
 
